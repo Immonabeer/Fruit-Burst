@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruiest</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@3.5.0/dist/full.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/27735274cd.js" crossorigin="anonymous"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .font {
+      font-family: 'Work Sans', sans-serif;
+    }
+  </style>
+
+
+
+</head>
+
+<body>
+
+
+  <header class="container mx-auto">
+    <div class="bg-[#F85559] p-4 rounded-full hidden lg:block">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center space-x-0.5">
+          <a href="" class="btn btn-ghost btn-sm font-medium text-white">Home</a>
+          <a href="" class="btn btn-ghost btn-sm font-medium text-white">About Us</a>
+          <a href="" class="btn btn-ghost btn-sm text-white">Shop</a>
+          <a href="" class="btn btn-ghost btn-sm text-white">All Fruits</a>
+        </div>
+
+        <div class="flex space-x-2 items-center">
+
+          <div class="w-10 h-10">
+            <img src="images/logo.png" alt="">
+          </div>
+
+          <div>
+            <p class="text-3xl font-bold text-white">Fruit Burst</p>
+          </div>
+
+        </div>
+
+
+        <div class="flex items-center space-x-4 relative">
+          <input type="text" class="form-input rounded-3xl w-64 px-4 py-2 border-0" placeholder="Search here">
+          <span class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+            <i class="fas fa-search"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+    <header class="lg:hidden">
+      <div class="navbar bg-transparent justify-between ">
+        <div class="flex-none">
+
+
+
+          <div class="flex justify-center items-center">
+            <img src="images/logo.png" alt="" class="h-12">
+            <a class="btn btn-ghost normal-case text-xl">Fruit Burst</a>
+          </div>
+
+        </div>
+
+
+        <button class="btn btn-square btn-ghost">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            class="inline-block w-5 h-5 stroke-current">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+
+
+
+      </div>
+    </header>
+
+
+  </header>
+
+  <main class="mt-14 container mx-auto ">
+
+
+    <section>
+      <div class="carousel w-full relative">
+
+
+
+        <div id="slide1" class="carousel-item relative w-full">
+          <img src="images/banner1.png" class="w-full brightness-75" />
+          <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+            <p class="text-white text-2xl md:text-6xl font-bold mb-4">Exotic tastes at your doorstep</p>
+            <p class="text-white text-sm md:text-normal mb-4">We supply highly quality organic products</p>
+            <a href="#" class="btn border-0 bg-[#F85559] text-white ">Shop Now</a>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+            <a href="#slide4" class="btn btn-circle">❮</a>
+            <a href="#slide2" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+
+
+
+        <div id="slide2" class="carousel-item relative w-full">
+          <img src="images/banner2.png" class="w-full brightness-75" />
+          <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+            <p class="text-white text-2xl md:text-6xl font-bold mb-4">Exotic tastes at your doorstep</p>
+            <p class="text-white text-sm md:text-normal mb-4">We supply highly quality organic products</p>
+            <a href="#" class="btn border-0 bg-[#F85559] text-white ">Shop Now</a>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+            <a href="#slide1" class="btn btn-circle">❮</a>
+            <a href="#slide3" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+
+
+
+        <div id="slide3" class="carousel-item relative w-full">
+          <img src="images/banner3.png" class="w-full brightness-75" />
+          <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+            <p class="text-white text-2xl md:text-6xl font-bold mb-4">Exotic tastes at your doorstep</p>
+            <p class="text-white text-sm md:text-normal mb-4">We supply highly quality organic products</p>
+            <a href="#" class="btn border-0 bg-[#F85559] text-white ">Shop Now</a>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+            <a href="#slide2" class="btn btn-circle">❮</a>
+            <a href="#slide4" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+
+
+
+
+        <div id="slide4" class="carousel-item relative w-full">
+          <img src="images/banner4.png" class="w-full brightness-75" />
+          <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+            <p class="text-white text-2xl md:text-6xl font-bold mb-4">Exotic tastes at your doorstep</p>
+            <p class="text-white text-sm md:text-normal mb-4">We supply highly quality organic products</p>
+            <a href="#" class="btn border-0 bg-[#F85559] text-white ">Shop Now</a>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+            <a href="#slide3" class="btn btn-circle">❮</a>
+            <a href="#slide1" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <section
+      class=" max-w-4xl mx-auto items-center justify-center -mt-20 bg-white relative left-1/5 p-7 rounded-xl hidden md:block ">
+
+      <div class="flex text-center justify-center">
+        <div>
+          <img src="images/fruit1.png" alt="">
+          <p>Grapes</p>
+        </div>
+
+        <div>
+          <img src="images/fruit2.png" alt="">
+          <p>Orange</p>
+        </div>
+
+        <div>
+          <img src="images/fruit3.png" alt="">
+          <p>Mango</p>
+        </div>
+
+        <div>
+          <img src="images/fruit4.png" alt="">
+          <p>Strawberry</p>
+        </div>
+
+        <div>
+          <img src="images/fruit5.png" alt="">
+          <p>Pomegranate</p>
+        </div>
+      </div>
+
+
+    </section>
+
+
+    <section class="lg:mt-40  md:mt-3">
+
+      <div class="lg:flex  lg:justify-between">
+
+        <div class=" md:grid-cols-1 text-center md:text-left mb-2 md:mb-5 ">
+          <p class="text-3xl  font-bold mb-6">Deal of the day</p>
+          <p class=":md:text-sm">Contrary to popular belief, is not simply random text. It has roots in a piece of
+            classical <br> Latin
+            literature from 45 BC, making it over 2000 years old.</p>
+        </div>
+
+        <div class="md:mt-15 ">
+          <div class="grid grid-flow-col gap-5 text-center auto-cols-max">
+            <div class="flex flex-col">
+              <span class="countdown font-bold text-5xl ">
+                <span style="--value:29;"></span>
+              </span>
+              <p class="opacity-76 mt-3">Days</p>
+            </div>
+
+
+            <div class="mt-4  relative">
+              <img src="images/Frame.svg" alt="">
+            </div>
+
+
+            <div class="flex flex-col">
+              <span class="countdown font-bold text-5xl">
+                <span style="--value:15;"></span>
+              </span>
+              <p class="opacity-76 mt-3">Hours</p>
+            </div>
+
+            <div class="mt-4  relative">
+              <img src="images/Frame.svg" alt="">
+            </div>
+
+            <div class="flex flex-col">
+              <span class="countdown font-bold text-5xl">
+                <span style="--value:25;"></span>
+              </span>
+              <p class="opacity-76 mt-3">Minutes</p>
+            </div>
+
+            <div class="mt-4  relative">
+              <img src="images/Frame.svg" alt="">
+            </div>
+
+            <div class="flex flex-col">
+              <span class="countdown font-bold text-5xl">
+                <span style="--value:08;"></span>
+              </span>
+              <p class="opacity-76 mt-3">Seconds</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="lg:flex mt-12 justify-between md:gap-5 gap-2">
+
+
+        <div class="card border-2 bg-base-100 p-14 ">
+          <figure class="px-10 pt-10">
+            <img src="images/fruit6.png" alt="apple" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">12.90$ - 18.85$</h2>
+            <hr class="border-t border-[#1212121A] my-4 w-full">
+            <p>Apples</p>
+            <img src="images/stars.svg" alt="">
+            <div class="card-actions mt-2">
+              <button class="btn bg-transparent border-0 text-pink-500"
+                onclick="my_modal_4.showModal()">Details</button>
+              <dialog id="my_modal_4" class="modal">
+                <form method="dialog" class="modal-box">
+                  <div class="flex justify-center items-center"><img src="images/fruit6.png" alt="" class="h-60 w-60">
+                  </div>
+                  <h3 class="font-bold text-2xl ">Apples</h3>
+                  <p class="py-2">Professional employees are there for you to pick the most <br> amazing and fresh
+                    fruits.</p>
+                  <div class="justify-center items-center flex"><img src="images/stars.svg" alt=""></div>
+                  <div class="modal-action justify-center items-center flex gap-3">
+                    <button class="btn btn-outline btn-error">Close</button>
+                    <button class="btn btn-error text-white">Buy Now</button>
+                  </div>
+                </form>
+              </dialog>
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-2  bg-base-100 p-14 ">
+          <figure class="px-10 pt-10">
+            <img src="images/fruit7.png" alt="apple" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">12.90$ - 18.85$</h2>
+            <hr class="border-t border-[#1212121A] my-4 w-full">
+            <p>Orange</p>
+            <img src="images/stars.svg" alt="">
+            <div class="card-actions mt-2">
+              <button class="btn bg-transparent border-0 text-pink-500"
+                onclick="my_modal_3.showModal()">Details</button>
+              <dialog id="my_modal_3" class="modal">
+                <form method="dialog" class="modal-box">
+                  <div class="flex justify-center items-center"><img src="images/fruit7.png" alt="" class="h-60 w-60">
+                  </div>
+                  <h3 class="font-bold text-2xl ">Orange</h3>
+                  <p class="py-2">Professional employees are there for you to pick the most <br> amazing and fresh
+                    fruits.</p>
+                  <div class="justify-center items-center flex"><img src="images/stars.svg" alt=""></div>
+                  <div class="modal-action justify-center items-center flex gap-3">
+                    <button class="btn btn-outline btn-error">Close</button>
+                    <button class="btn btn-error text-white">Buy Now</button>
+                  </div>
+                </form>
+              </dialog>
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-2  bg-base-100 p-14 ">
+          <figure class="px-10 pt-10">
+            <img src="images/fruit8.png" alt="apple" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">12.90$ - 18.85$</h2>
+            <hr class="border-t border-[#1212121A] my-4 w-full">
+            <p>Red Dragon</p>
+            <img src="images/stars.svg" alt="">
+            <div class="card-actions mt-2">
+              <button class="btn bg-transparent border-0 text-pink-500"
+                onclick="my_modal_2.showModal()">Details</button>
+              <dialog id="my_modal_2" class="modal">
+                <form method="dialog" class="modal-box">
+                  <div class="flex justify-center items-center"><img src="images/fruit8.png" alt="" class="h-60 w-60">
+                  </div>
+                  <h3 class="font-bold text-2xl ">Red Dragon</h3>
+                  <p class="py-2">Professional employees are there for you to pick the most <br> amazing and fresh
+                    fruits.</p>
+                  <div class="justify-center items-center flex"><img src="images/stars.svg" alt=""></div>
+                  <div class="modal-action justify-center items-center flex gap-3">
+                    <button class="btn btn-outline btn-error">Close</button>
+                    <button class="btn btn-error text-white">Buy Now</button>
+                  </div>
+                </form>
+              </dialog>
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-2  bg-base-100 p-14">
+          <figure class="px-10 pt-10">
+            <img src="images/fruit9.png" alt="apple" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">12.90$ - 18.85$</h2>
+            <hr class="border-t border-[#1212121A] my-4 w-full">
+            <p>Banana</p>
+            <img src="images/stars.svg" alt="">
+            <div class="card-actions mt-2">
+              <button class="btn bg-transparent border-0 text-pink-500"
+                onclick="my_modal_1.showModal()">Details</button>
+              <dialog id="my_modal_1" class="modal">
+                <form method="dialog" class="modal-box">
+                  <div class="flex justify-center items-center"><img src="images/fruit9.png" alt="" class="h-60 w-60">
+                  </div>
+                  <h3 class="font-bold text-2xl ">Banana</h3>
+                  <p class="py-2">Professional employees are there for you to pick the most <br> amazing and fresh
+                    fruits.</p>
+                  <div class="justify-center items-center flex"><img src="images/stars.svg" alt=""></div>
+                  <div class="modal-action justify-center items-center flex gap-3">
+                    <button class="btn btn-outline btn-error">Close</button>
+                    <button class="btn btn-error text-white">Buy Now</button>
+                  </div>
+                </form>
+              </dialog>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <div class="justify-center items-center flex mt-10">
+        <button class="btn btn-error text-white font-bold">Shop All</button>
+      </div>
+
+
+
+
+
+
+
+
+
+    </section>
+
+
+
+
+    <section class="mt-40 p-16 -ml-44">
+
+      <div class="hero bg-cover bg-center bg-no-repeat" style="background-image: url(./images/banner1.png);">
+        <div class="hero-overlay bg-opacity-90"></div>
+        <div class="hero-content text-center text-neutral-content">
+          <div class="max-w-full">
+            <h1 class="mb-5 text-5xl font-bold text-white">Meet the team section</h1>
+            <p class="mb-5 text-white">Contrary to popular belief, is not simply random text. It has roots in a piece of
+              classical <br> Latin literature from 45 BC, making it over 2000 years old.</p>
+    
+
+
+              <div class="lg:flex md:grid py-13 px-14 text-white">
+                <div class="card w-96 bg-transparent">
+                  <figure class="px-10 pt-10">
+                    <img src="images/member1.png" alt="Shoes" class="rounded-xl" />
+                  </figure>
+                  <div class="card-body items-center text-center">
+                    <h2 class="card-title">Awlad Hossain</h2>
+                    <p>Fruits Expert</p>
+                    <div class="card-actions">
+                      <img src="images/facebook 1.svg" alt="">
+                      <img src="images/twitter (1) 1.svg" alt="">
+                      <img src="images/linkedin 1.svg" alt="">
+                    </div>
+                  </div>
+                </div>
+
+
+
+                <div class="card w-96 bg-transparent">
+                  <figure class="px-10 pt-10">
+                    <img src="images/member2.png" alt="Shoes" class="rounded-xl" />
+                  </figure>
+                  <div class="card-body items-center text-center">
+                    <h2 class="card-title">Safia Chowdhury</h2>
+                    <p>Fruits Expert</p>
+                    <div class="card-actions">
+                      <img src="images/facebook 1.svg" alt="">
+                      <img src="images/twitter (1) 1.svg" alt="">
+                      <img src="images/linkedin 1.svg" alt="">
+                    </div>
+                  </div>
+                </div>
+
+
+
+
+                <div class="card w-96 bg-transparent">
+                  <figure class="px-10 pt-10">
+                    <img src="images/member3.png" alt="Shoes" class="rounded-xl" />
+                  </figure>
+                  <div class="card-body items-center text-center">
+                    <h2 class="card-title">Rokib Hossain</h2>
+                    <p>Fruits Expert</p>
+                    <div class="card-actions">
+                      <img src="images/facebook 1.svg" alt="">
+                      <img src="images/twitter (1) 1.svg" alt="">
+                      <img src="images/linkedin 1.svg" alt="">
+                    </div>
+                  </div>
+                </div>
+
+
+
+
+                <div class="card w-96 bg-transparent">
+                  <figure class="px-10 pt-10">
+                    <img src="images/member4.png" alt="Shoes" class="rounded-xl" />
+                  </figure>
+                  <div class="card-body items-center text-center">
+                    <h2 class="card-title">Chaity</h2>
+                    <p>Fruits Expert</p>
+                    <div class="card-actions">
+                      <img src="images/facebook 1.svg" alt="">
+                      <img src="images/twitter (1) 1.svg" alt="">
+                      <img src="images/linkedin 1.svg" alt="">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <section class="mt-40">
+
+
+
+      <div class="text-center">
+        <p class="font-bold text-4xl">Why Choose Us</p>
+        <p class="mt-6 mb-15 md:font-bold text-center">Contrary to popular belief, is not simply random text. It has
+          roots in a piece of
+          classical<br>
+          Latin literature from 45 BC, making it over 2000 years old.</p>
+      </div>
+
+      <div class="lg:hidden">
+        <img src="images/whychoose1.png" alt="" class="h-30 w-64 ml-20">
+      </div>
+
+      <div class="flex justify-between items-center">
+
+        <div>
+          <div class="flex items-center gap-5">
+
+            <div class="md:grid-cols-1">
+              <div class="rounded-full bg-slate-100 p-4">
+                <img src="images/group 1.svg" alt="">
+              </div>
+            </div>
+
+
+            <div>
+              <p class="font-bold text-2xl">Dedicated Team</p>
+              <hr class="border-t border-black my-4 w-24">
+              <p>Professional employees are there for you to pick <br> the most amazing and fresh fruits.</p>
+            </div>
+
+          </div>
+
+          <div class="flex items-center mt-6 gap-5">
+
+            <div>
+              <div class="rounded-full bg-slate-100 p-4">
+                <img src="images/love 1.svg" alt="">
+              </div>
+            </div>
+
+
+            <div>
+              <p class="font-bold text-2xl">Fresh is Best</p>
+              <hr class="border-t border-black my-4 w-24">
+              <p>Professional employees are there for you to pick <br> the most amazing and fresh fruits.</p>
+            </div>
+
+          </div>
+
+          <div class="flex items-center mt-6 gap-5">
+
+            <div>
+              <div class="rounded-full bg-slate-100 p-4">
+                <img src="images/gift-box 1.svg" alt="">
+              </div>
+            </div>
+
+
+            <div>
+              <p class="font-bold text-2xl">Gift Certificates</p>
+              <hr class="border-t border-black my-4 w-24">
+              <p>Professional employees are there for you to pick <br> the most amazing and fresh fruits.</p>
+            </div>
+
+          </div>
+        </div>
+
+        <img src="images/whychoose1.png" alt="" class="max-w-2xl max-h-80 hidden lg:block">
+
+
+        <div class="text-end ">
+          <div class="flex items-center gap-5">
+
+            <div>
+              <p class="font-bold text-2xl">Integrated Supplier</p>
+              <div class="flex justify-end">
+                <hr class="border-t border-r border-black my-4 w-24">
+              </div>
+              <p>Professional employees are there for you to pick <br> the most amazing and fresh fruits.</p>
+            </div>
+
+            <div>
+              <div class="rounded-full bg-slate-100 p-4">
+                <img src="images/fruit 1.svg" alt="">
+              </div>
+            </div>
+
+
+
+          </div>
+
+
+          <div class="flex items-center gap-5">
+
+            <div>
+              <p class="font-bold text-2xl">Sustainable Practice</p>
+              <div class="flex justify-end">
+                <hr class="border-t border-r border-black my-4 w-24">
+              </div>
+              <p>Professional employees are there for you to pick <br> the most amazing and fresh fruits.</p>
+            </div>
+
+            <div>
+              <div class="rounded-full bg-slate-100 p-4">
+                <img src="images/ice-cream 1.svg" alt="">
+              </div>
+            </div>
+
+
+
+          </div>
+
+
+
+          <div class="flex items-center gap-5">
+
+            <div>
+              <p class="font-bold text-2xl">The Benefits Only</p>
+              <div class="flex justify-end">
+                <hr class="border-t border-r border-black my-4 w-24">
+              </div>
+              <p>Professional employees are there for you to pick <br> the most amazing and fresh fruits.</p>
+            </div>
+
+            <div>
+              <div class="rounded-full bg-slate-100 p-4">
+                <img src="images/like 1.svg" alt="">
+              </div>
+            </div>
+
+
+
+          </div>
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer class="footer footer-center p-5 md:p-10 bg-black text-base-content rounded mt-20 text-white">
+
+    <div class="flex items-center md:gap-4">
+      <img src="images/logo.png" alt="" class="w-8 h-8 md:w-10 md:h-10">
+      <p class="font-medium text-lg md:text-2xl">Fruit Burst</p>
+    </div>
+
+    <div class="flex flex-col md:flex-row md:justify-center md:text-left">
+      <div class="grid grid-flow-col gap-4 md:gap-12 md:text-base lg:text-lg">
+        <a class="link link-hover">Home</a>
+        <a class="link link-hover">About Us</a>
+        <a class="link link-hover">Shop</a>
+        <a class="link link-hover">All Fruits</a>
+      </div>
+      <div class="grid grid-flow-col gap-4 md:gap-12 md:text-base lg:text-lg">
+        <a class="link link-hover">Support</a>
+        <a class="link link-hover">My Account</a>
+      </div>
+    </div>
+
+    <div class="flex gap-4 md:gap-9">
+      <img src="images/footer/twitter 1.svg" alt="" class="w-6 h-6 md:w-8 md:h-8">
+      <img src="images/footer/facebook 1 (1).svg" alt="" class="w-6 h-6 md:w-8 md:h-8">
+      <img src="images/footer/Group 49.svg" alt="" class="w-6 h-6 md:w-8 md:h-8">
+      <img src="images/footer/linkedin 1 (1).svg" alt="" class="w-6 h-6 md:w-8 md:h-8">
+      <img src="images/footer/instagram 1.svg" alt="" class="w-6 h-6 md:w-8 md:h-8">
+      <img src="images/footer/apple 1.svg" alt="" class="w-6 h-6 md:w-8 md:h-8">
+    </div>
+
+  </footer>
+
+
+</body>
+
+
+
+
+</html>
